@@ -1,0 +1,20 @@
+---
+title: "OnePageR03"
+author: "Robert A. Stevens"
+date: "January 6, 2017"
+output: html_document
+---
+
+```{r, comment=NA}
+
+```
+
+http://togaware.com/onepager/
+
+# A Survival Guide to Data Science with R
+
+# 3. An Introduction to R Programming: 
+
+- Chapter ()
+
+- R ()

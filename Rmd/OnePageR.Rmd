@@ -1,0 +1,191 @@
+---
+title: "OnePageR"
+author: "Robert A. Stevens"
+date: "January 3, 2017"
+output: html_document
+---
+
+http://togaware.com/onepager/
+
+# A Survival Guide to Data Science with R
+
+These draft chapters weave together a collection of tools for the data scientist-tools that are all part of the R [1] Statistical Software Suite.
+
+Each chapter is a  collection of one (or more) pages that cover particular aspects of the topic. The chapters can be worked through as a hands-on guide to a specific task and then used as a reference guide. Each page aims to be a bite sized chunk for hands-on learning, building on what has gone before. Many chapters also have a lecture pack and a laboratory session where a number of tasks can be completed. The R code sitting behind each chapter is also provided and can be easily run standalone to replicate the material presented in the chapter.
+
+The  material begins with an overview of how an organisation should go about setting up their Analytics capability and then introduce the Data Scientist to R.
+
+The material here is in various stages of completeness and is always under development! Chapters will change (improve) regularly. All of the material is provided under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License [2] allowing access to everyone for any purpose (except commercial) and is provided at no cost. Refer to the Data Mining Survival Guide [3] or my book on *Data Mining with Rattle and R: The Art of Excavating Data for Knowledge Discovery* (Use R) [4] for related material.
+
+Enjoy!
+
+The data used across the chapters is available for download as data.zip [5].
+
+
+# Download Data Science Templates
+
+- Data	
+    + 00_setup.R http://handsondatascience.com/scripts/00_setup.R
+    + 10_ingest.R http://handsondatascience.com/scripts/10_ingest.R
+    + 20_observe.R http://handsondatascience.com/scripts/20_observe.R
+    + 30_prepare.R http://handsondatascience.com/scripts/30_prepare.R
+    + 40_meta.R http://handsondatascience.com/scripts/40_meta.R
+    + 50_save.R http://handsondatascience.com/scripts/50_save.R
+
+- Classification	
+    + 60_model.R http://handsondatascience.com/scripts/60_model.R
+    + 62_rpart.R http://handsondatascience.com/scripts/62_rpart.R
+    + 64_randomForest.R http://handsondatascience.com/scripts/64_randomForest.R
+    + 66_xgboost.R
+    + 68_dnn.R
+
+- Regression
+    + 70_model.R
+    + 72_lm.R
+    + 74_rpart
+    + 76_dnn.R
+
+# Part 1: Data Science
+
+1. Data Mining, Analytics, and Data Science: Chapter - R - Lecture
+
+2. Rattle to R: Chapter - R
+
+3. An Introduction to R Programming: Chapter - R
+
+4. Literate Data Science with KnitR: Chapter - R - Lecture
+
+5. More Basics of R Chapter - R
+
+# Part 2: Dealing With Data
+
+6. A Template for Preparing Data: Chapter - R
+
+7. Reading Data into R: *Chapter - *R
+
+8. Open Access Data via the CKAN API: Chapter - R
+
+9. Exploring and Summarising Data: *Chapter - *R
+
+10. Visualising Data with GGPlot2: *Chapter - *R
+
+11. Transforming Data: *Chapter - *R
+
+12. Case Study: Analysis of Sea Ports: Chapter - R
+
+13. Case Study: Web Log Analysis: Chapter - R
+
+# Part 3: Building Models
+
+14. A Template for Building Models: Chapter - R
+
+15. Cluster Analysis: Chapter - R - Lecture
+
+16. Association Analysis: Chapter - R - Lecture
+
+17. Decision Trees: *Lecture - *Chapter - *R - *Rattle
+
+18. Ensembles of Decision Trees: *Lecture - *Chapter - *R
+
+19. Support Vector Machines
+
+20. Neural Networks
+
+21. Naive Bayes: Chapter - R
+
+22. Multivariate Adaptive Regression Splines: Chapter - R
+
+23. Evaluating Models: *Chapter - *R
+
+24. Scoring (R)
+
+25. PMML (R) Exporting Models for Deployment
+
+# Part 4: Advanced R and Analytics
+
+26. Strings: Chapter, R
+
+27. Dates and Time: *Chapter - *R
+
+28. Spatial Data *Chapter - *R
+
+29. Big Data *Chapter - *R
+
+30. Exploring Different Plots: Chapter - R
+
+31. Writing Functions: Chapter - R
+
+32. Parallel Processing: Chapter - R
+
+33. Environments: *Chapter - R
+
+34. Text Mining: *Chapter - *R - Corpus as tar.gz or zip
+
+35. Social Network Analysis: Chapter - R
+
+36. Genetic Programming: Chapter - R
+
+37. Time Series Analysis: Chapter - R
+
+# Part 5: Appendicies
+
+38. Doing R with Style: Chapter - R
+
+39. Packaging (R) Pulling it Together into a Package: Chapter
+
+# Other great resources for modular approaches to learning R include:
+
+- Jared Knowles' R-Bootcamp [6]
+
+# Other Togaware resources:
+
+- Introducing Data Mining - Lecture [7]
+
+- Ensembles in the ATO - October 2014 [8]
+
+- International Centre for Free and Open Source Software - May 2015 [9] (PDF [?])
+
+- CUNY NSF Workshop - March 2014 [10] (PDF [11])
+
+- AusDM-2013 Tutorial - November 2013 [12]
+
+- IDEAL-2013 Tutorial - October 2013 [13]
+
+# Other resources include:
+
+- Resources from WhoIsHostingThis [14]
+
+# Local package archive:
+
+install.packages("rattle" , repos = "http://rattle.togaware.com", type = "source")  
+install.packages("wsrf"   , repos = "http://rattle.togaware.com", type = "source")  
+install.packages("wsrpart", repos = "http://rattle.togaware.com", type = "source")  
+install.packages("wskm"   , repos = "http://rattle.togaware.com", type = "source")  
+
+[1] https://www.r-project.org/
+
+[2] https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+[3] http://datamining.togaware.com/
+
+[4] https://www.amazon.com/Data-Mining-Rattle-Excavating-Knowledge/dp/1441998896/ref=sr_1_1?s=books&ie=UTF8&qid=1483480075&sr=1-1
+
+[5] http://handsondatascience.com/data.zip
+
+[6] https://www.jaredknowles.com/r-bootcamp/
+
+[7] http://handsondatascience.com/DataMiningL.pdf
+
+[8] http://togaware.com/access/141007_canrug_release.pdf
+
+[9] http://icfoss.org/R/
+
+[10] http://datamining.ws.gc.cuny.edu/2014/03/24/graham-williams-workshop/
+
+[11] http://togaware.com/access/1403_CUNYWorkshop.pdf
+
+[12] http://togaware.com/access/AusDMTutorial.pdf
+
+[13] http://togaware.com/access/HefeiTutorial.pdf
+
+[14] http://www.whoishostingthis.com/resources/r-programming/

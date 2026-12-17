@@ -1,0 +1,23 @@
+---
+title: "OnePageR04"
+author: "Robert A. Stevens"
+date: "January 6, 2017"
+output: html_document
+---
+
+```{r, comment=NA}
+
+```
+
+http://togaware.com/onepager/
+
+# A Survival Guide to Data Science with R
+
+# 4. Literate Data Science with KnitR
+
+- Chapter (KnitRO.pdf)
+
+- R (KnitRO.pdf)
+
+- Lecture (KnitRL.pdf)
+
